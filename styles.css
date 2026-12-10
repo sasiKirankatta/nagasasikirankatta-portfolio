@@ -302,42 +302,21 @@ body {
 
   .modal-detail-grid p {
     font-size: 13px;
-}
-}
-/* Additional Hero Skill Badges */
-
-.chip-spring {
-  top: 2%;
-  left: 34%;
-  animation-delay: -1.5s;
+  }
 }
 
-.chip-micro {
-  top: 48%;
-  right: -3%;
-  animation-delay: -2s;
-}
+.education-subheading{margin-top:58px}.education-subheading .overline{margin:0}.education-subheading h3{font-size:24px;letter-spacing:-.04em;margin:10px 0 0}
 
-.chip-kafka {
-  bottom: 3%;
-  left: 30%;
-  animation-delay: -2.5s;
-}
 
-.chip-k8s {
-  top: 3%;
-  right: 24%;
-  animation-delay: -3s;
+/* Education and certification section */
+.education-subheading {
+  margin-top: 58px;
 }
-
-.chip-rest {
-  bottom: 42%;
-  left: -2%;
-  animation-delay: -1s;
+.education-subheading .overline {
+  margin: 0;
 }
-
-.chip-redis {
-  bottom: 2%;
-  right: 27%;
-  animation-delay: -3.5s;
+.education-subheading h3 {
+  font-size: 24px;
+  letter-spacing: -.04em;
+  margin: 10px 0 0;
 }
