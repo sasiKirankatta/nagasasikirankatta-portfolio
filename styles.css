@@ -442,7 +442,7 @@ body {
 body.light .skill-panel { box-shadow: 0 10px 28px rgba(30,50,50,.055); }
 body.light .skill-chips span { background: rgba(15,35,35,.025); }
 
-@media (max-width: 950px) {
+@media (max-width: 780px) {
   .skill-panels { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .toolkit-intro { gap: 28px; }
 }
@@ -452,4 +452,99 @@ body.light .skill-chips span { background: rgba(15,35,35,.025); }
   .skill-panels { grid-template-columns: 1fr; gap: 13px; }
   .skill-panel { min-height: 0; padding: 20px; }
   .skill-panel-title { margin-bottom: 15px; }
+}
+
+
+
+
+/* =========================================================
+   HERO FLOATING SKILL CHIPS
+   Give every chip its own orbit position so new labels do not
+   stack over the central system card.
+   ========================================================= */
+.chip-java {
+  top: 17%;
+  left: 7%;
+  animation-delay: -0.5s;
+}
+.chip-cloud {
+  top: 25%;
+  right: 2%;
+  animation-delay: -1s;
+}
+.chip-docker {
+  bottom: 21%;
+  left: 3%;
+  animation-delay: -2.4s;
+}
+.chip-sql {
+  bottom: 14%;
+  right: 9%;
+  animation-delay: -3.2s;
+}
+.chip-spring {
+  top: 3%;
+  left: 26%;
+  animation-delay: -1.5s;
+}
+.chip-k8s {
+  top: 6%;
+  right: 25%;
+  animation-delay: -3s;
+}
+.chip-rest {
+  top: 49%;
+  left: -2%;
+  animation-delay: -1s;
+}
+.chip-micro {
+  top: 49%;
+  right: -3%;
+  animation-delay: -2s;
+}
+.chip-kafka {
+  bottom: 4%;
+  left: 31%;
+  animation-delay: -2.5s;
+}
+.chip-redis {
+  bottom: 3%;
+  right: 27%;
+  animation-delay: -3.5s;
+}
+
+@media (max-width: 850px) {
+  .hero-art {
+    overflow: visible;
+  }
+  .float-chip {
+    padding: 8px 10px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 650px) {
+  .hero-art {
+    height: 360px;
+    overflow: visible;
+  }
+
+  .float-chip {
+    padding: 7px 9px;
+    font-size: 9px;
+    border-radius: 8px;
+    white-space: nowrap;
+  }
+
+  /* Keep the smaller-screen labels around the outside edge. */
+  .chip-java { top: 2%; left: 0; }
+  .chip-spring { top: 2%; left: auto; right: 2%; }
+  .chip-cloud { top: 23%; right: 0; }
+  .chip-k8s { top: 23%; left: 0; right: auto; }
+  .chip-rest { top: 46%; left: 0; }
+  .chip-micro { top: 46%; right: 0; }
+  .chip-docker { bottom: 18%; left: 0; }
+  .chip-sql { bottom: 18%; right: 0; }
+  .chip-kafka { bottom: 1%; left: 2%; }
+  .chip-redis { bottom: 1%; right: 2%; }
 }
