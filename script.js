@@ -3,7 +3,7 @@ const CONFIG = {
   email: 'sasikirankatta10@gmail.com',
   github: 'https://github.com/sasiKirankatta',
   linkedin: 'https://www.linkedin.com/in/naga-sasikiran-katta/',
-  resume: 'assets/resume.pdf'
+  resume: 'assets/NagaSasikiranKatta.pdf'
 };
 
 const roleEl = document.getElementById('typedRole');
