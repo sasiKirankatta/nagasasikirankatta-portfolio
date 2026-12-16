@@ -32,6 +32,27 @@
     rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
   <link rel="stylesheet" href="styles.css" />
+  <style>
+    .about-profile-photo {
+      display: block;
+      width: 264px;
+      height: 264px;
+      object-fit: cover;
+      object-position: center 25%;
+      border: 1px solid rgba(155, 231, 196, 0.38);
+      border-radius: 18px;
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.32), 0 0 0 7px rgba(155, 231, 196, 0.04);
+      margin: 26px 0 0;
+    }
+
+    @media (max-width: 650px) {
+      .about-profile-photo {
+        width: 158px;
+        height: 190px;
+        margin-top: 22px;
+      }
+    }
+  </style>
 </head>
 
 <body>
@@ -103,6 +124,8 @@
         <div class="section-heading reveal">
           <p class="overline">A LITTLE INTRODUCTION</p>
           <h2>Curious by nature.<br><span class="muted-heading">Engineer by choice.</span></h2>
+          <img class="about-profile-photo" src="assets/profile-photo.webp" alt="Portrait of Naga Sasikiran Katta"
+            loading="lazy" decoding="async" />
         </div>
         <div class="about-content reveal">
           <p class="large-copy">I enjoy turning complex requirements into practical software — especially backend
